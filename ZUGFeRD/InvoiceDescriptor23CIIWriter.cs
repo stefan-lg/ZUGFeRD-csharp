@@ -1034,7 +1034,13 @@ namespace s2industries.ZUGFeRD
                     Writer.WriteElementString("ram", "TypeCode", tradeAllowanceCharge.Tax.TypeCode.EnumToString());
                     if (tradeAllowanceCharge.Tax.CategoryCode.HasValue)
                         Writer.WriteElementString("ram", "CategoryCode", tradeAllowanceCharge.Tax.CategoryCode?.EnumToString());
-                    Writer.WriteElementString("ram", "RateApplicablePercent", _formatDecimal(tradeAllowanceCharge.Tax.Percent));
+
+                    // BR-O-06, BR-O-07: VAT rate must not be specified for category O
+                    if (tradeAllowanceCharge.Tax.CategoryCode != TaxCategoryCodes.O)
+                    {
+                        Writer.WriteElementString("ram", "RateApplicablePercent", _formatDecimal(tradeAllowanceCharge.Tax.Percent)); // BT-96, BT-103
+                    }
+
                     Writer.WriteEndElement();
                 }
                 Writer.WriteEndElement();
