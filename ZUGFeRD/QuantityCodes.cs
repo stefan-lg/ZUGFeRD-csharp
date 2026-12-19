@@ -643,6 +643,50 @@ namespace s2industries.ZUGFeRD
         /// Mutually Defined
         /// </summary>
         ZZ,
+
+        /// <summary>
+        /// Arbeitstag
+        /// Working day
+        /// </summary>
+        E49,
+
+        /// <summary>
+        /// Arbeitsauftrag
+        /// Job
+        /// </summary>
+        E51,
+
+        /// <summary>
+        /// Fahrt
+        /// Trip
+        /// </summary>
+        E54,
+
+        /// <summary>
+        /// Laufender Meter
+        /// Linear metre
+        /// Abkürzung: lfm
+        /// </summary>
+        LM,
+
+        /// <summary>
+        /// Pfund
+        /// Pound
+        /// Abkürzung: lb
+        /// </summary>
+        LBR,
+
+        /// <summary>
+        /// Gigawattstunde
+        /// Abkürzung: GWh
+        /// </summary>
+        GWH,
+
+        /// <summary>
+        /// Dutzend
+        /// Dozen
+        /// </summary>
+        DZN,
     }
 
 
